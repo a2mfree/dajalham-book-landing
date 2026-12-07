@@ -12,6 +12,31 @@
     .book-cover{position:relative;z-index:1;display:block;width:auto;max-width:min(100%,350px);max-height:430px;object-fit:contain;transform:rotate(2deg);border-radius:3px;box-shadow:20px 26px 52px rgba(0,0,0,.48)}
     @media(max-width:800px){.wrap{width:min(100% - 36px,var(--max))}.nav{height:65px}.navlinks{display:none}.hero{padding:116px 0 54px;min-height:auto}.hero-grid{grid-template-columns:1fr;gap:8px}.hero h1{font-size:clamp(42px,10vw,68px)}.hero-copy>p{font-size:15px}.book-stage{height:390px}.book-cover{max-height:370px}.stats-grid{gap:8px}.stat{font-size:10px}.stat strong{display:block;font-size:20px;margin:0}.section{padding:74px 0}.outcomes{grid-template-columns:repeat(2,1fr)}.outcome{min-height:205px;padding:18px}.outcome h3{font-size:18px}.parts{grid-template-columns:1fr}.part{min-height:230px;padding:22px}.collab-grid,.guide-grid{grid-template-columns:1fr;gap:28px}.collab{padding:60px 0}.guide{padding:74px 0}.guide-list{gap:9px}.guide-item{padding:15px}.author-card{display:block}.author .name{margin-top:20px}.final{padding:70px 0}.footer-inner{display:block}.footer-inner span{display:block;margin-top:7px}}
     @media(max-width:430px){.outcomes{grid-template-columns:1fr}.outcome{min-height:170px}.guide-list{grid-template-columns:1fr}.button{flex:1}.book-stage{height:355px}.book-cover{max-height:340px}}
+  
+    .case-browser{background:#f0eef4;padding:100px 0}
+    .case-head{max-width:760px;margin-bottom:32px}
+    .case-head .eyebrow{color:var(--purple)}
+    .case-head h2{margin:14px 0;font-size:clamp(34px,4.5vw,54px);line-height:1.16;letter-spacing:-.07em}
+    .case-head p{margin:0;color:#696775;font-size:16px}
+    .case-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+    .case-tab{border:1px solid #d9d6e1;background:#fff;color:#393743;border-radius:99px;padding:12px 17px;font:800 14px inherit;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+    .case-tab span{margin-left:7px;color:#817e89;font-size:11px}
+    .case-tab[aria-selected="true"]{background:#17161e;border-color:#17161e;color:#fff}
+    .case-tab[aria-selected="true"] span{color:var(--lime)}
+    .case-tab:focus-visible,.case-item:focus-visible{outline:3px solid var(--purple);outline-offset:3px}
+    .case-picked{display:flex;align-items:center;gap:16px;min-height:94px;padding:18px 22px;margin-bottom:14px;border-radius:13px;background:#17161e;color:#fff}
+    .case-picked span{flex:0 0 auto;color:var(--lime);font-size:12px;font-weight:850}
+    .case-picked strong{font-size:20px;letter-spacing:-.035em}
+    .case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+    .case-item{display:flex;flex-direction:column;align-items:flex-start;gap:9px;min-height:112px;padding:16px 17px;text-align:left;border:1px solid #e1dfe7;border-radius:11px;background:#fff;color:#17161e;cursor:pointer;transition:transform .15s,border-color .15s,box-shadow .15s}
+    .case-item:hover{transform:translateY(-2px);border-color:#9e94db;box-shadow:0 8px 20px rgba(35,27,71,.08)}
+    .case-item[aria-pressed="true"]{border-color:var(--purple);box-shadow:inset 0 0 0 1px var(--purple)}
+    .case-item span{color:#777481;font-size:11px;font-weight:800}
+    .case-item strong{font-size:14px;line-height:1.4;letter-spacing:-.025em}
+    .case-item[hidden]{display:none}
+    @media(max-width:800px){.case-browser{padding:74px 0}.case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.case-picked{align-items:flex-start;flex-direction:column;justify-content:center;gap:7px}.case-picked strong{font-size:18px}}
+    @media(max-width:430px){.case-grid{grid-template-columns:1fr}.case-tab{padding:11px 13px;font-size:12px}.case-head p{font-size:14px}}
+
   </style>
 </head>
 <body>
@@ -36,12 +61,125 @@
       <article class="part" data-number="03"><div class="part-head"><h3>제미나이</h3><span class="range">사례 43–56</span></div><p>사진 속 글자와 자료를 정리하고, 이미지·영상·구글 서비스와 함께 쓰는 방법을 익힙니다.</p><div class="chips"><span class="chip">영어 학습 자료</span><span class="chip">광고 이미지·인포그래픽</span><span class="chip">짧은 홍보 영상</span><span class="chip">Gmail·캘린더</span><span class="chip">회의 결정 사항</span></div></article>
       <article class="part" data-number="04"><div class="part-head"><h3>빅3 AI 함께 활용하기</h3><span class="range">사례 57–68</span></div><p>업무의 각 단계에 맞는 AI를 골라 연결하며 전략·마케팅·영업·채용·교육·창업 과제를 풀어 갑니다.</p><div class="chips"><span class="chip">신사업 타당성 검토</span><span class="chip">마케팅 자료 분석</span><span class="chip">브랜드 영상 기획·제작</span><span class="chip">고객 맞춤 제안</span><span class="chip">사업계획서·대본</span></div></article>
     </div></div></section>
+    
+    <section class="case-browser" id="cases">
+      <div class="wrap">
+        <div class="case-head">
+          <div class="eyebrow">68 practical cases</div>
+          <h2>사례 1번부터 68번까지 살펴보기</h2>
+          <p>AI별 활용 사례와 빅3 AI 협업 사례를 탭으로 골라 보세요. 사례를 누르면 제목이 크게 표시됩니다.</p>
+        </div>
+        <div class="case-tabs" role="tablist" aria-label="활용 사례 구분">
+          <button class="case-tab" type="button" role="tab" data-filter="chatgpt" aria-selected="true">챗지피티 <span>01–21</span></button>
+          <button class="case-tab" type="button" role="tab" data-filter="claude" aria-selected="false">클로드 <span>22–42</span></button>
+          <button class="case-tab" type="button" role="tab" data-filter="gemini" aria-selected="false">제미나이 <span>43–56</span></button>
+          <button class="case-tab" type="button" role="tab" data-filter="collab" aria-selected="false">빅3 AI 협업 <span>57–68</span></button>
+        </div>
+        <div class="case-picked" aria-live="polite">
+          <span id="casePickedLabel">사례 01 · 챗지피티</span>
+          <strong id="casePickedTitle">나만의 기본 지침 작성하기</strong>
+        </div>
+        <div class="case-grid" id="caseGrid" aria-label="사례 목록">
+          <button class="case-item" type="button" data-category="chatgpt" data-number="1" data-name="챗지피티" data-title="나만의 기본 지침 작성하기" aria-pressed="false"><span>사례 01 · 챗지피티</span><strong>나만의 기본 지침 작성하기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="2" data-name="챗지피티" data-title="30일 콘텐츠 기획하기" aria-pressed="false"><span>사례 02 · 챗지피티</span><strong>30일 콘텐츠 기획하기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="3" data-name="챗지피티" data-title="막힌 기획, 아이디어 회의로 풀어내기" aria-pressed="false"><span>사례 03 · 챗지피티</span><strong>막힌 기획, 아이디어 회의로 풀어내기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="4" data-name="챗지피티" data-title="브랜드 콘셉트 방향 잡기" aria-pressed="false"><span>사례 04 · 챗지피티</span><strong>브랜드 콘셉트 방향 잡기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="5" data-name="챗지피티" data-title="발표 대본 빠르게 완성하기" aria-pressed="false"><span>사례 05 · 챗지피티</span><strong>발표 대본 빠르게 완성하기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="6" data-name="챗지피티" data-title="광고용 이미지 제작하기" aria-pressed="false"><span>사례 06 · 챗지피티</span><strong>광고용 이미지 제작하기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="7" data-name="챗지피티" data-title="제품 초기 디자인 시안 아이디어 얻기" aria-pressed="false"><span>사례 07 · 챗지피티</span><strong>제품 초기 디자인 시안 아이디어 얻기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="8" data-name="챗지피티" data-title="직접 찍은 제품 사진을 홍보 이미지로 바꾸기" aria-pressed="false"><span>사례 08 · 챗지피티</span><strong>직접 찍은 제품 사진을 홍보 이미지로 바꾸기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="9" data-name="챗지피티" data-title="자주 묻는 질문 리스트 정리하기" aria-pressed="false"><span>사례 09 · 챗지피티</span><strong>자주 묻는 질문 리스트 정리하기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="10" data-name="챗지피티" data-title="강의 계획서 초안 완성하기" aria-pressed="false"><span>사례 10 · 챗지피티</span><strong>강의 계획서 초안 완성하기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="11" data-name="챗지피티" data-title="고객 응대 이메일 템플릿 만들기" aria-pressed="false"><span>사례 11 · 챗지피티</span><strong>고객 응대 이메일 템플릿 만들기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="12" data-name="챗지피티" data-title="이메일 발송 자동화하기" aria-pressed="false"><span>사례 12 · 챗지피티</span><strong>이메일 발송 자동화하기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="13" data-name="챗지피티" data-title="VBA 코드 작성하여 엑셀 업무 자동화하기" aria-pressed="false"><span>사례 13 · 챗지피티</span><strong>VBA 코드 작성하여 엑셀 업무 자동화하기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="14" data-name="챗지피티" data-title="중요한 일정, 알림부터 안내 메일까지 한 번에 챙기기" aria-pressed="false"><span>사례 14 · 챗지피티</span><strong>중요한 일정, 알림부터 안내 메일까지 한 번에 챙기기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="15" data-name="챗지피티" data-title="플러그인으로 반복되는 업무 자동화하기" aria-pressed="false"><span>사례 15 · 챗지피티</span><strong>플러그인으로 반복되는 업무 자동화하기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="16" data-name="챗지피티" data-title="내 컴퓨터 정산 파일로 월별 손익 자동 정리하기" aria-pressed="false"><span>사례 16 · 챗지피티</span><strong>내 컴퓨터 정산 파일로 월별 손익 자동 정리하기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="17" data-name="챗지피티" data-title="쌓인 메일함, 답장 초안까지 손쉽게 정리하기" aria-pressed="false"><span>사례 17 · 챗지피티</span><strong>쌓인 메일함, 답장 초안까지 손쉽게 정리하기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="18" data-name="챗지피티" data-title="인기 유튜브 영상 분석하고 기획안 만들기" aria-pressed="false"><span>사례 18 · 챗지피티</span><strong>인기 유튜브 영상 분석하고 기획안 만들기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="19" data-name="챗지피티" data-title="파일을 프레젠테이션 자료로 바꿔 주는 나만의 웹앱 만들기" aria-pressed="false"><span>사례 19 · 챗지피티</span><strong>파일을 프레젠테이션 자료로 바꿔 주는 나만의 웹앱 만들기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="20" data-name="챗지피티" data-title="스크롤로 넘기는 인터랙티브 HTML 발표 자료 만들기" aria-pressed="false"><span>사례 20 · 챗지피티</span><strong>스크롤로 넘기는 인터랙티브 HTML 발표 자료 만들기</strong></button>
+          <button class="case-item" type="button" data-category="chatgpt" data-number="21" data-name="챗지피티" data-title="24시간 알아서 척척, 나만의 특급 비서 닷츠 채용하기" aria-pressed="false"><span>사례 21 · 챗지피티</span><strong>24시간 알아서 척척, 나만의 특급 비서 닷츠 채용하기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="22" data-name="클로드" data-title="설문조사와 인터뷰 문항 작성하기" aria-pressed="false"><span>사례 22 · 클로드</span><strong>설문조사와 인터뷰 문항 작성하기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="23" data-name="클로드" data-title="보고서 작성하기" aria-pressed="false"><span>사례 23 · 클로드</span><strong>보고서 작성하기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="24" data-name="클로드" data-title="가정통신문 작성하기" aria-pressed="false"><span>사례 24 · 클로드</span><strong>가정통신문 작성하기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="25" data-name="클로드" data-title="나만의 소개 프로필 카드 만들기" aria-pressed="false"><span>사례 25 · 클로드</span><strong>나만의 소개 프로필 카드 만들기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="26" data-name="클로드" data-title="한눈에 보는 재무 대시보드 만들기" aria-pressed="false"><span>사례 26 · 클로드</span><strong>한눈에 보는 재무 대시보드 만들기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="27" data-name="클로드" data-title="구글 설문지 쉽게 만들기" aria-pressed="false"><span>사례 27 · 클로드</span><strong>구글 설문지 쉽게 만들기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="28" data-name="클로드" data-title="서비스 로그 데이터 분석하기" aria-pressed="false"><span>사례 28 · 클로드</span><strong>서비스 로그 데이터 분석하기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="29" data-name="클로드" data-title="노션과 연동하여 반복되는 회의록 양식 만들기" aria-pressed="false"><span>사례 29 · 클로드</span><strong>노션과 연동하여 반복되는 회의록 양식 만들기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="30" data-name="클로드" data-title="구글 드라이브에 흩어진 자료를 모아 시각 자료 만들기" aria-pressed="false"><span>사례 30 · 클로드</span><strong>구글 드라이브에 흩어진 자료를 모아 시각 자료 만들기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="31" data-name="클로드" data-title="커넥터로 신규 입사자 온보딩 체크리스트 챙기기" aria-pressed="false"><span>사례 31 · 클로드</span><strong>커넥터로 신규 입사자 온보딩 체크리스트 챙기기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="32" data-name="클로드" data-title="안 읽은 메일 골라 답장 초안까지 완성하는 ‘메일 정리 스킬’ 만들기" aria-pressed="false"><span>사례 32 · 클로드</span><strong>안 읽은 메일 골라 답장 초안까지 완성하는 ‘메일 정리 스킬’ 만들기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="33" data-name="클로드" data-title="나만의 견적서 초안 스킬 만들고 반복 활용하기" aria-pressed="false"><span>사례 33 · 클로드</span><strong>나만의 견적서 초안 스킬 만들고 반복 활용하기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="34" data-name="클로드" data-title="제각각인 매출 데이터, 스킬로 만들어 매달 정리하기" aria-pressed="false"><span>사례 34 · 클로드</span><strong>제각각인 매출 데이터, 스킬로 만들어 매달 정리하기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="35" data-name="클로드" data-title="여러 엑셀 파일에 흩어진 내용 통합하기" aria-pressed="false"><span>사례 35 · 클로드</span><strong>여러 엑셀 파일에 흩어진 내용 통합하기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="36" data-name="클로드" data-title="문서 폴더 자동 정리하기" aria-pressed="false"><span>사례 36 · 클로드</span><strong>문서 폴더 자동 정리하기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="37" data-name="클로드" data-title="쌓여 있는 영수증으로 경비 정산서 자동 완성하기" aria-pressed="false"><span>사례 37 · 클로드</span><strong>쌓여 있는 영수증으로 경비 정산서 자동 완성하기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="38" data-name="클로드" data-title="고객 클레임 이력으로 맞춤 CS 훈련 스킬 만들기" aria-pressed="false"><span>사례 38 · 클로드</span><strong>고객 클레임 이력으로 맞춤 CS 훈련 스킬 만들기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="39" data-name="클로드" data-title="코딩 없이 나만의 업무 자동화 도구 만들기" aria-pressed="false"><span>사례 39 · 클로드</span><strong>코딩 없이 나만의 업무 자동화 도구 만들기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="40" data-name="클로드" data-title="디자인 스킬로 클로드 코드에서 화면 디자인하기" aria-pressed="false"><span>사례 40 · 클로드</span><strong>디자인 스킬로 클로드 코드에서 화면 디자인하기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="41" data-name="클로드" data-title="테이스트 스킬로 웹사이트 디자인하기" aria-pressed="false"><span>사례 41 · 클로드</span><strong>테이스트 스킬로 웹사이트 디자인하기</strong></button>
+          <button class="case-item" type="button" data-category="claude" data-number="42" data-name="클로드" data-title="홍보용 인스타그램 카드 뉴스 완성하고 캔바에서 편집하기" aria-pressed="false"><span>사례 42 · 클로드</span><strong>홍보용 인스타그램 카드 뉴스 완성하고 캔바에서 편집하기</strong></button>
+          <button class="case-item" type="button" data-category="gemini" data-number="43" data-name="제미나이" data-title="사진 속 텍스트를 영어 학습 자료로 만들기" aria-pressed="false"><span>사례 43 · 제미나이</span><strong>사진 속 텍스트를 영어 학습 자료로 만들기</strong></button>
+          <button class="case-item" type="button" data-category="gemini" data-number="44" data-name="제미나이" data-title="흩어진 영수증을 인식해 한 번에 정리하기" aria-pressed="false"><span>사례 44 · 제미나이</span><strong>흩어진 영수증을 인식해 한 번에 정리하기</strong></button>
+          <button class="case-item" type="button" data-category="gemini" data-number="45" data-name="제미나이" data-title="이미지 수정 기능으로 프로필 사진 완성하기" aria-pressed="false"><span>사례 45 · 제미나이</span><strong>이미지 수정 기능으로 프로필 사진 완성하기</strong></button>
+          <button class="case-item" type="button" data-category="gemini" data-number="46" data-name="제미나이" data-title="이미지 합성 기능으로 광고 이미지 만들기" aria-pressed="false"><span>사례 46 · 제미나이</span><strong>이미지 합성 기능으로 광고 이미지 만들기</strong></button>
+          <button class="case-item" type="button" data-category="gemini" data-number="47" data-name="제미나이" data-title="홍보용 인포그래픽 만들기" aria-pressed="false"><span>사례 47 · 제미나이</span><strong>홍보용 인포그래픽 만들기</strong></button>
+          <button class="case-item" type="button" data-category="gemini" data-number="48" data-name="제미나이" data-title="스케치부터 3D 렌더링까지 제품 디자인 기획하기" aria-pressed="false"><span>사례 48 · 제미나이</span><strong>스케치부터 3D 렌더링까지 제품 디자인 기획하기</strong></button>
+          <button class="case-item" type="button" data-category="gemini" data-number="49" data-name="제미나이" data-title="이미지 두 장으로 짧은 홍보 영상 만들기" aria-pressed="false"><span>사례 49 · 제미나이</span><strong>이미지 두 장으로 짧은 홍보 영상 만들기</strong></button>
+          <button class="case-item" type="button" data-category="gemini" data-number="50" data-name="제미나이" data-title="블로그와 인스타그램 게시물 완성하기" aria-pressed="false"><span>사례 50 · 제미나이</span><strong>블로그와 인스타그램 게시물 완성하기</strong></button>
+          <button class="case-item" type="button" data-category="gemini" data-number="51" data-name="제미나이" data-title="지메일과 연동해 메일함 업무 빠르게 처리하기" aria-pressed="false"><span>사례 51 · 제미나이</span><strong>지메일과 연동해 메일함 업무 빠르게 처리하기</strong></button>
+          <button class="case-item" type="button" data-category="gemini" data-number="52" data-name="제미나이" data-title="구글 캘린더로 일정 관리하기" aria-pressed="false"><span>사례 52 · 제미나이</span><strong>구글 캘린더로 일정 관리하기</strong></button>
+          <button class="case-item" type="button" data-category="gemini" data-number="53" data-name="제미나이" data-title="회사 소개 자료로 채용 공고문 완성하기" aria-pressed="false"><span>사례 53 · 제미나이</span><strong>회사 소개 자료로 채용 공고문 완성하기</strong></button>
+          <button class="case-item" type="button" data-category="gemini" data-number="54" data-name="제미나이" data-title="회의록으로 주간 결정 사항 정리하기" aria-pressed="false"><span>사례 54 · 제미나이</span><strong>회의록으로 주간 결정 사항 정리하기</strong></button>
+          <button class="case-item" type="button" data-category="gemini" data-number="55" data-name="제미나이" data-title="딥 리서치 자료를 기획안으로 구조화하기" aria-pressed="false"><span>사례 55 · 제미나이</span><strong>딥 리서치 자료를 기획안으로 구조화하기</strong></button>
+          <button class="case-item" type="button" data-category="gemini" data-number="56" data-name="제미나이" data-title="제미나이 노트북으로 영어 듣기와 독해 공부하기" aria-pressed="false"><span>사례 56 · 제미나이</span><strong>제미나이 노트북으로 영어 듣기와 독해 공부하기</strong></button>
+          <button class="case-item" type="button" data-category="collab" data-number="57" data-name="빅3 AI 협업" data-title="신사업 타당성 검증하기" aria-pressed="false"><span>사례 57 · 빅3 AI 협업</span><strong>신사업 타당성 검증하기</strong></button>
+          <button class="case-item" type="button" data-category="collab" data-number="58" data-name="빅3 AI 협업" data-title="마케팅 데이터를 분석해 설득력 있는 프레젠테이션 만들기" aria-pressed="false"><span>사례 58 · 빅3 AI 협업</span><strong>마케팅 데이터를 분석해 설득력 있는 프레젠테이션 만들기</strong></button>
+          <button class="case-item" type="button" data-category="collab" data-number="59" data-name="빅3 AI 협업" data-title="다양한 브랜드 비주얼 시안을 빠르게 만들기" aria-pressed="false"><span>사례 59 · 빅3 AI 협업</span><strong>다양한 브랜드 비주얼 시안을 빠르게 만들기</strong></button>
+          <button class="case-item" type="button" data-category="collab" data-number="60" data-name="빅3 AI 협업" data-title="브랜드 홍보 영상 기획하고 스토리보드 만들기" aria-pressed="false"><span>사례 60 · 빅3 AI 협업</span><strong>브랜드 홍보 영상 기획하고 스토리보드 만들기</strong></button>
+          <button class="case-item" type="button" data-category="collab" data-number="61" data-name="빅3 AI 협업" data-title="브랜드 홍보 영상 완성하기" aria-pressed="false"><span>사례 61 · 빅3 AI 협업</span><strong>브랜드 홍보 영상 완성하기</strong></button>
+          <button class="case-item" type="button" data-category="collab" data-number="62" data-name="빅3 AI 협업" data-title="AI 이미지에 모션 그래픽 입히기" aria-pressed="false"><span>사례 62 · 빅3 AI 협업</span><strong>AI 이미지에 모션 그래픽 입히기</strong></button>
+          <button class="case-item" type="button" data-category="collab" data-number="63" data-name="빅3 AI 협업" data-title="고객 분류하고 맞춤 제안서 만들기" aria-pressed="false"><span>사례 63 · 빅3 AI 협업</span><strong>고객 분류하고 맞춤 제안서 만들기</strong></button>
+          <button class="case-item" type="button" data-category="collab" data-number="64" data-name="빅3 AI 협업" data-title="면접 질문지부터 평가 종합까지 한 번에 끝내기" aria-pressed="false"><span>사례 64 · 빅3 AI 협업</span><strong>면접 질문지부터 평가 종합까지 한 번에 끝내기</strong></button>
+          <button class="case-item" type="button" data-category="collab" data-number="65" data-name="빅3 AI 협업" data-title="수업 아이디어 구상하고 참고 자료 찾기" aria-pressed="false"><span>사례 65 · 빅3 AI 협업</span><strong>수업 아이디어 구상하고 참고 자료 찾기</strong></button>
+          <button class="case-item" type="button" data-category="collab" data-number="66" data-name="빅3 AI 협업" data-title="학습 콘텐츠를 정리해 평가 및 복습 자료 완성하기" aria-pressed="false"><span>사례 66 · 빅3 AI 협업</span><strong>학습 콘텐츠를 정리해 평가 및 복습 자료 완성하기</strong></button>
+          <button class="case-item" type="button" data-category="collab" data-number="67" data-name="빅3 AI 협업" data-title="사업계획서 완성하기" aria-pressed="false"><span>사례 67 · 빅3 AI 협업</span><strong>사업계획서 완성하기</strong></button>
+          <button class="case-item" type="button" data-category="collab" data-number="68" data-name="빅3 AI 협업" data-title="유튜브 콘텐츠 기획하고 대본 완성하기" aria-pressed="false"><span>사례 68 · 빅3 AI 협업</span><strong>유튜브 콘텐츠 기획하고 대본 완성하기</strong></button>
+        </div>
+      </div>
+    </section>
+
     <section class="collab"><div class="wrap collab-grid"><div><div class="eyebrow">One team, three AIs</div><h2>한 가지 AI에만<br>모든 일을 맡기지 않도록</h2><p>원고 속 신사업 검토 사례에서는 아이디어 구상과 경쟁사 분석, 자료 조사, 기획안 작성의 단계를 나누고 각 단계에 맞춰 AI를 이어 씁니다.</p></div><div class="steps"><div class="step"><b>STEP 01</b><div><strong>아이디어를 말로 풀어 봅니다</strong><span>챗지피티 음성 모드로 브레인스토밍하고 생각을 정리합니다.</span></div></div><div class="step"><b>STEP 02</b><div><strong>경쟁사와 자료를 살펴봅니다</strong><span>서비스 페이지와 필요한 자료를 분석해 다음 작업의 근거를 마련합니다.</span></div></div><div class="step"><b>STEP 03</b><div><strong>검토 기획안으로 이어 갑니다</strong><span>클로드로 사업 타당성을 검토하고 기획안 형태로 정리합니다.</span></div></div></div></div></section>
     <section class="guide" id="practice"><div class="wrap guide-grid"><div class="section-head"><div class="eyebrow">Learn by doing</div><h2>읽고, 따라 하고,<br>내 업무에 맞게 고치기</h2><p>예시 하나부터 시작해도 좋습니다. 원고는 화면별 사용법과 구체적인 프롬프트를 함께 보여 줍니다.</p></div><div class="guide-list"><div class="guide-item"><strong>기초부터 차근차근</strong><span>생성형 AI, 프롬프트 작성, 토큰을 아끼며 대화하기</span></div><div class="guide-item"><strong>도구별 사용법 안내</strong><span>각 AI의 특징과 모델 선택, 기본 기능 익히기</span></div><div class="guide-item"><strong>바로 따라 할 프롬프트</strong><span>사례별 예시와 결과물을 보고 내 상황에 맞게 수정하기</span></div><div class="guide-item"><strong>실무와 일상에 적용</strong><span>각 사례에 유용한 업무와 추천 대상, 활용 방법 확인하기</span></div></div></div></section>
     <section class="author"><div class="wrap author-card"><div><div class="eyebrow">About the author</div><h2>이호정 지음</h2><p>생성형 AI 활용법을 유튜브와 강의로 알려 온 저자가 챗지피티, 클로드, 제미나이를 사용하며 유용하다고 느낀 사례를 모았습니다.</p></div><div class="name">『챗지피티·클로드·제미나이 다 잘함』</div></div></section>
     <section class="final"><div class="wrap"><div class="eyebrow">Start with one useful case</div><h2>지금 내 업무에 필요한 사례부터,<br>AI와 함께 해 보세요</h2><p>68가지 사례 중 하나를 따라 해 보며 빅3 AI의 활용법과 협업 방법을 익혀 보세요.</p><div class="actions" style="justify-content:center"><a class="button primary" href="#outcomes">할 수 있는 일 다시 보기 ↑</a><a class="button ghost" href="mailto:master@rdbook.co.kr?subject=%EC%B1%85%20%EC%B6%9C%EA%B0%84%20%EB%B0%8F%20%EA%B5%AC%EB%A7%A4%20%EB%AC%B8%EC%9D%98">출간·구매 문의</a></div><p class="isbn">전면개정판 발행 예정일 2026년 12월 20일 · ISBN 979-11-94084-53-2 · 출판사 리코멘드</p></div></section>
   </main>
   <footer class="footer"><div class="wrap footer-inner"><span>© 리코멘드 · 『챗지피티·클로드·제미나이 다 잘함』</span><span>문의 <a href="mailto:master@rdbook.co.kr">master@rdbook.co.kr</a> · <a href="https://www.rdbook.co.kr/" target="_blank" rel="noreferrer">rdbook.co.kr</a></span></div></footer>
+
+  <script>
+    (() => {
+      const tabs = [...document.querySelectorAll(".case-tab")];
+      const cards = [...document.querySelectorAll(".case-item")];
+      const pickedLabel = document.getElementById("casePickedLabel");
+      const pickedTitle = document.getElementById("casePickedTitle");
+      function chooseCard(card) {
+        cards.forEach(item => item.setAttribute("aria-pressed", String(item === card)));
+        pickedLabel.textContent = `사례 ${String(card.dataset.number).padStart(2,"0")} · ${card.dataset.name}`;
+        pickedTitle.textContent = card.dataset.title;
+      }
+      tabs.forEach(tab => tab.addEventListener("click", () => {
+        tabs.forEach(item => item.setAttribute("aria-selected", String(item === tab)));
+        cards.forEach(card => { card.hidden = card.dataset.category !== tab.dataset.filter; });
+        const selected = cards.find(card => card.getAttribute("aria-pressed") === "true" && !card.hidden);
+        if (!selected) chooseCard(cards.find(card => !card.hidden));
+      }));
+      cards.forEach(card => card.addEventListener("click", () => chooseCard(card)));
+    })();
+  </script>
+
 </body>
 </html>
 
